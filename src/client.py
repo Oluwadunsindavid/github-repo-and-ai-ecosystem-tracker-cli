@@ -51,6 +51,7 @@ class GitHubClient:
             print(f"Network error while fetching {owner}/{repo}: {e}")
             return None
 
+
 # Keeps test prints from running automatically when main.py imports GitHubClient later in Milestone 4.
 if __name__ == "__main__":
     client = GitHubClient()
