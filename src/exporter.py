@@ -55,6 +55,7 @@ if __name__ == "__main__":
         "bad-format-no-slash",
         "oluwadunsindavid/python-for-ai",
         "oluwadunsindavid/mojito_cocktails",
+        "oluwadunsindavid/github-repo-and-ai-ecosystem-tracker-cli",
     ]
 
     analysis_result = analyzer.analyze_repos(sample_targets)

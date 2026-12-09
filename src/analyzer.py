@@ -88,6 +88,7 @@ if __name__ == "__main__":
 
     # Case 1: Batch with multiple valid repos (to check star sorting), a missing repo, and bad input.
     sample_targets = [
+        "oluwadunsindavid/github-repo-and-ai-ecosystem-tracker-cli",
         "psf/requests",
         "oyewodayo/focusbell",
         "psf/this-repo-does-not-exist-999",
