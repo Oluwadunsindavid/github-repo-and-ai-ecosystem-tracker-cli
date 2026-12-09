@@ -70,7 +70,7 @@ class RepoAnalyzer:
         }
 
 
-# # Keeps test prints from running automatically when main.py imports GitHubClient later in Milestone 4.
+# Keeps test prints from running automatically when main.py imports GitHubClient later in Milestone 4.
 # if __name__ == "__main__":
 #     client = GitHubClient()
 #     analyzer = RepoAnalyzer(client)
