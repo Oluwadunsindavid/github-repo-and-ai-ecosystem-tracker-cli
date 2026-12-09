@@ -82,10 +82,3 @@ uv run python src/main.py psf/requests openai/openai-python \
 ## Author
 
 Akinmuboni Oluwadunsin David
-
-```
-
-### One Final Check Before Sharing
-Run the exact command you put under **Usage** in a fresh terminal session from a clean state to confirm it works end-to-end before sending the link.
-
-```
